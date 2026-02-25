@@ -16,24 +16,10 @@
       <description></description>
     </item>
     <item>
-      <title>Example</title>
-      <link>http://localhost:1313/tags/example/</link>
-      <pubDate>Fri, 09 Dec 2022 19:53:33 +0530</pubDate>
-      <guid>http://localhost:1313/tags/example/</guid>
-      <description></description>
-    </item>
-    <item>
       <title>Exemple</title>
       <link>http://localhost:1313/tags/exemple/</link>
       <pubDate>Fri, 09 Dec 2022 19:53:33 +0530</pubDate>
       <guid>http://localhost:1313/tags/exemple/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Markdown Syntax</title>
-      <link>http://localhost:1313/tags/markdown-syntax/</link>
-      <pubDate>Fri, 09 Dec 2022 19:53:33 +0530</pubDate>
-      <guid>http://localhost:1313/tags/markdown-syntax/</guid>
       <description></description>
     </item>
     <item>
@@ -72,20 +58,6 @@
       <description></description>
     </item>
     <item>
-      <title>Sample</title>
-      <link>http://localhost:1313/tags/sample/</link>
-      <pubDate>Sat, 03 Apr 2021 23:29:21 +0530</pubDate>
-      <guid>http://localhost:1313/tags/sample/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Emoji Support</title>
-      <link>http://localhost:1313/tags/emoji-support/</link>
-      <pubDate>Sat, 03 Apr 2021 22:53:58 +0530</pubDate>
-      <guid>http://localhost:1313/tags/emoji-support/</guid>
-      <description></description>
-    </item>
-    <item>
       <title>Soporte De Emoji</title>
       <link>http://localhost:1313/tags/soporte-de-emoji/</link>
       <pubDate>Sat, 03 Apr 2021 22:53:58 +0530</pubDate>
@@ -100,10 +72,24 @@
       <description></description>
     </item>
     <item>
+      <title>Example</title>
+      <link>http://localhost:1313/tags/example/</link>
+      <pubDate>Sat, 03 Apr 2021 22:41:10 +0530</pubDate>
+      <guid>http://localhost:1313/tags/example/</guid>
+      <description></description>
+    </item>
+    <item>
       <title>Placeholder Text</title>
       <link>http://localhost:1313/tags/placeholder-text/</link>
       <pubDate>Sat, 03 Apr 2021 22:41:10 +0530</pubDate>
       <guid>http://localhost:1313/tags/placeholder-text/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Sample</title>
+      <link>http://localhost:1313/tags/sample/</link>
+      <pubDate>Sat, 03 Apr 2021 22:41:10 +0530</pubDate>
+      <guid>http://localhost:1313/tags/sample/</guid>
       <description></description>
     </item>
     <item>
@@ -132,13 +118,6 @@
       <link>http://localhost:1313/tags/contenu-enrichi/</link>
       <pubDate>Sat, 03 Apr 2021 19:53:33 +0530</pubDate>
       <guid>http://localhost:1313/tags/contenu-enrichi/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Rich Content</title>
-      <link>http://localhost:1313/tags/rich-content/</link>
-      <pubDate>Sat, 03 Apr 2021 19:53:33 +0530</pubDate>
-      <guid>http://localhost:1313/tags/rich-content/</guid>
       <description></description>
     </item>
   </channel>
